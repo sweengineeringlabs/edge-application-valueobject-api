@@ -1,0 +1,28 @@
+[package]
+name         = "edge-application-valueobject-api"
+version      = "0.1.0"
+edition      = "2021"
+license      = "MIT OR Apache-2.0"
+rust-version = "1.95"
+authors      = ["SWE Engineering Labs"]
+repository   = "https://github.com/sweengineeringlabs/edge-application-valueobject-api"
+description  = "edge-application-valueobject — api/ layer only (port contract). Phase 1 of the api/core split, see edge-application#144."
+keywords     = ["domain", "valueobject", "sea", "swe", "port"]
+categories   = ["development-tools"]
+
+[package.metadata.arch]
+application_type = "lib"
+service_type     = "valueobject-api"
+
+[lib]
+path = "main/src/lib.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
